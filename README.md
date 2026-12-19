@@ -3,7 +3,7 @@
 Next.js 15 (App Router) + TypeScript, plain CSS tokens, `motion` for the dock. Light "graph paper" canvas by default, midnight theme on toggle.
 Free-tier friendly: images are pre-sized in `/public`, the 3D viewer loads only on tap, nothing uses Vercel's image optimiser.
 
-## Edit the content
+## Edit the content 
 - `src/content/data.ts`: communities, services, case studies, reviews, FAQ.
 - `src/lib/site.ts`: links, Cal.com URL, Discord ID, the "Ask Claude" prompt.
 
